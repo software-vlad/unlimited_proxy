@@ -15,3 +15,10 @@ __pycache__/
 dist/
 build/
 .DS_Store
+
+# Secrets — never track
+credentials.json
+proton-recovery-phrase.pdf
+*.pem
+*.key
+*.pfx
