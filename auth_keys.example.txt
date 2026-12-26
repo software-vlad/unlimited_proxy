@@ -1,0 +1,7 @@
+# Copy to auth_keys.txt (gitignored) and add one real auth key per line.
+# Blank lines and # comments are ignored.
+# Style is auto-detected: keys starting with sk- -> Bearer, else -> X-API-Key.
+# You can force a style with the bearer: / apikey: prefix.
+
+# sk-replace-with-your-real-key
+# apikey:replace-with-your-real-key

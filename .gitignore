@@ -22,3 +22,9 @@ proton-recovery-phrase.pdf
 *.pem
 *.key
 *.pfx
+
+# Local secrets / keys — never track
+auth_keys.txt
+my_kilo_keys.txt
+MY_OUTLOOK_EMAILS.txt
+HOW_TO_MAKE_OUTLOOK_EMAIL_LEGIT.txt
